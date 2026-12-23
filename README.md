@@ -53,9 +53,9 @@ The **Network Traffic Analytics & Observability** market is estimated at **$3.2�
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending) — with live star badges linking to stargazers page*
+*Sorted by GitHub_Stars (descending) — with live Stars_Badges linking to stargazers page*
 
-| Project | Stars | Description | Language | Key Features |
+| Project | GitHub_Stars | Description | Language | Key Features |
 |---------|-------|-------------|----------|--------------|
 | **[ntopng](https://github.com/ntop/ntopng)** | [![GitHub Repo stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers) | AI-powered network monitoring & traffic analysis — flow collection, **deep packet inspection (nDPI)**, on-prem AI analyst in one console | C/Lua | **450+ protocols** via nDPI (sees Teams/Netflix, not just port 443), TLS/JA4/DNS metadata, NetFlow/sFlow/IPFIX → ClickHouse, **On-prem AI analyst** (plain-language queries → charts/root causes/evidence), Community Edition (GPLv3) free, Scale: 10–100 Gbit with PF_RING |
 | **[GoFlow2](https://github.com/netsampler/goflow2)** | [![GitHub Repo stars](https://img.shields.io/github/stars/netsampler/goflow2?style=social&color=white)](https://github.com/netsampler/goflow2/stargazers) | High-performance **NetFlow/IPFIX/sFlow collector in Go** — gathers network info from flow protocols, serializes in common format | Go | Protocols: NetFlow v5, IPFIX/NetFlow v9 (sampling rate from Option Data Set), sFlow v5; Modular decoder → protobuf/raw producers; **Collector only** — storage, transport, enrichment, graphing, alerting **not provided** (build your pipeline) |
@@ -105,7 +105,7 @@ The **Network Traffic Analytics & Observability** market is estimated at **$3.2�
 
 1. **Fork** the repo.
 2. Add/edit entries in `README.md` (follow existing table format).
-3. Include: name, link, 1–2 sentence description, SaaS vs open-source, pricing/free tier specifics, company size, star count (for OSS).
+3. Include: name, link, 1–2 sentence description, SaaS vs open-source, pricing/free tier specifics, company size, Stars_Count (for OSS).
 4. Submit PR with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
