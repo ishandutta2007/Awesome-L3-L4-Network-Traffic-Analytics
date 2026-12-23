@@ -2,6 +2,10 @@
 
 ![Banner](assets/banner.svg)
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+
 ## 🌟 Top L3/L4 Network Traffic Analytics Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
@@ -117,6 +121,26 @@ The **Network Traffic Analytics & Observability** market is estimated at **$3.2�
 - **Kentik requires annual contracts**: The $2,000/month Pro edition is **billed annually** ($24,000/year) — no monthly option. Retention is **120 days traffic visibility and 45 days forensic data**.
 - **SolarWinds SWOSH requires a separately purchased SQL Server host**: The node-based licensing is simple (~£6–£13/node/month), but the database host is an additional cost.
 - **Datadog NPM costs scale with hosts**: Network Performance starts at **$5 per host/month** (annual), but log ingestion and APM costs add up quickly for large environments.
+
+---
+
+## 🌟 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-L3-L4-Network-Traffic-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-L3-L4-Network-Traffic-Analytics&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-L3-L4-Network-Traffic-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-L3-L4-Network-Traffic-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your network engineering, SRE, and security teams
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance
+
+Your support keeps this resource current and comprehensive for the network observability community. Thank you! 🙏
 
 ---
 
